@@ -188,8 +188,8 @@ img { border: 0; max-width: 100%; }
 @media (min-width: 1024px) {
   .legal-grid {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
-    gap: 56px;
+    grid-template-columns: 236px minmax(0, 1fr);
+    gap: 64px;
     align-items: start;
     margin-top: 36px;
   }
@@ -271,12 +271,6 @@ img { border: 0; max-width: 100%; }
   }
 }
 
-.legal-head { }
-
-@media (min-width: 1024px) {
-  .legal-head { margin-left: 276px; }
-}
-
 .legal-meta {
   margin: 10px 0 0;
   font-size: 13px;
@@ -285,6 +279,7 @@ img { border: 0; max-width: 100%; }
 
 .legal-intro {
   margin: 14px 0 0;
+  max-width: 62ch;
   font-size: 16px;
   line-height: 1.6;
 }
@@ -397,6 +392,7 @@ img { border: 0; max-width: 100%; }
   margin: 4px 0 0;
   font-size: 14.5px;
   line-height: 1.55;
+  max-width: 66ch;
 }
 
 /* ---------- document body ---------- */
@@ -441,6 +437,7 @@ dl.facts dd { color: var(--ink); }
 
 .section p {
   margin: 0 0 14px;
+  max-width: 66ch;
   font-size: 15px;
   line-height: 1.65;
 }
@@ -457,6 +454,7 @@ ul.list {
   list-style: none;
   display: grid;
   gap: 10px;
+  max-width: 66ch;
 }
 
 ul.list li {
@@ -483,6 +481,7 @@ ul.list li::before {
 
 dl.facts {
   margin: 0 0 14px;
+  max-width: 66ch;
 }
 
 dl.facts > div {
@@ -541,6 +540,7 @@ address {
 
 .note {
   margin: 10px 0 14px;
+  max-width: 66ch;
   font-size: 13.5px;
   line-height: 1.55;
   color: rgba(16, 35, 61, 0.7);
