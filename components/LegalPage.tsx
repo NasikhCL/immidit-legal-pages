@@ -178,12 +178,6 @@ export default function LegalPage({ doc }: { doc: Document }) {
         <>
             <SiteHeader />
             <main className="wrap legal">
-                <header className="legal-head">
-                    <h1 className="legal-title">{doc.title}</h1>
-                    <p className="legal-meta">{content.updatedLabel} {doc.updated}</p>
-                    <p className="legal-intro"><Inline text={doc.intro} /></p>
-                </header>
-
                 <div className="legal-grid">
                     <nav className="rail" aria-label={content.contentsLabel}>
                         <p className="rail-label">{content.contentsLabel}</p>
@@ -195,6 +189,12 @@ export default function LegalPage({ doc }: { doc: Document }) {
                             ))}
                         </ol>
                     </nav>
+
+                    <header className="legal-head">
+                        <h1 className="legal-title">{doc.title}</h1>
+                        <p className="legal-meta">{content.updatedLabel} {doc.updated}</p>
+                        <p className="legal-intro"><Inline text={doc.intro} /></p>
+                    </header>
 
                     <article className="legal-body">
                         <div className="kp">

@@ -183,16 +183,30 @@ img { border: 0; max-width: 100%; }
   .legal { padding-top: 44px; }
 }
 
-.legal-grid { display: block; margin-top: 26px; }
+.legal-grid {
+  display: flex;
+  flex-direction: column;
+  margin-top: 26px;
+}
+
+/* phone: title and intro, then the contents, then the body */
+.legal-head { order: 1; }
+.rail { order: 2; }
+.legal-body { order: 3; }
 
 @media (min-width: 1024px) {
   .legal-grid {
     display: grid;
     grid-template-columns: 236px minmax(0, 1fr);
-    gap: 64px;
+    column-gap: 64px;
+    row-gap: 0;
     align-items: start;
     margin-top: 36px;
   }
+  /* the contents start level with the title, not with the body */
+  .rail { grid-column: 1; grid-row: 1 / span 2; }
+  .legal-head { grid-column: 2; grid-row: 1; }
+  .legal-body { grid-column: 2; grid-row: 2; margin-top: 36px; }
 }
 
 /* contents */
