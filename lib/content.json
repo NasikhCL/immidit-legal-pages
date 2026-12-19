@@ -1,0 +1,693 @@
+{
+  "org": "immidit",
+  "contentsLabel": "Contents",
+  "keyPointsLabel": "Key points",
+  "updatedLabel": "Last updated:",
+  "documents": {
+    "privacy": {
+      "slug": "privacy",
+      "file": "privacy.html",
+      "title": "Privacy Policy",
+      "titleTag": "Privacy Policy — immidit Healthcare",
+      "updated": "12 November 2026",
+      "intro": "immidit handles sensitive health information. This policy explains exactly what we collect, why we need it, and how we protect it — in plain language.",
+      "keyPoints": [
+        "Your health data (conditions, allergies, prescriptions) is sensitive personal data under the DPDP Act 2023. We collect it only for care coordination.",
+        "We do not sell, rent, or trade your personal or health data to any third party for marketing or commercial purposes.",
+        "Data is shared only with your assigned nurse, the pharmacy fulfilling your kit, and payment processor Razorpay. Meta (Facebook) receives hashed contact data for ad measurement only.",
+        "You can request access, correction, or deletion of your data at any time. Clinical records are retained for 7 years as required by Indian healthcare regulations."
+      ],
+      "notices": [
+        {
+          "type": "p",
+          "text": "Antarlaapika Private Limited processes personal and health data in accordance with the Digital Personal Data Protection Act, 2023. Health data is treated as sensitive personal data and processed only with your consent and for the purpose disclosed at collection."
+        }
+      ],
+      "sections": [
+        {
+          "n": "01",
+          "id": "what-data-we-collect",
+          "title": "What data we collect",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "When you use immidit, we may collect:"
+            },
+            {
+              "type": "dl",
+              "items": [
+                {
+                  "term": "Identity",
+                  "desc": "Full name, date of birth, gender"
+                },
+                {
+                  "term": "Contact",
+                  "desc": "Mobile number, home address, pincode"
+                },
+                {
+                  "term": "Health data (sensitive)",
+                  "desc": "Blood group, known allergies, current medications, medical conditions, prescription documents uploaded for specific services"
+                },
+                {
+                  "term": "Payment",
+                  "desc": "Transaction ID, amount, payment status — processed via Razorpay. We never store your card or UPI credentials."
+                },
+                {
+                  "term": "Device & usage",
+                  "desc": "Browser/device type, pages visited, booking flow interactions — used to improve the app."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "02",
+          "id": "why-we-collect-it",
+          "title": "Why we collect it",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "lead": "Service delivery:",
+                  "text": "Your address and health data are essential for the nurse to find you and provide safe, appropriate care."
+                },
+                {
+                  "lead": "Safety:",
+                  "text": "Allergies and medical conditions help the nurse avoid contraindicated procedures and medications."
+                },
+                {
+                  "lead": "Billing:",
+                  "text": "Payment records are needed to issue receipts, process refunds, and comply with GST regulations."
+                },
+                {
+                  "lead": "Communication:",
+                  "text": "We send booking confirmations, nurse arrival alerts, and OTPs via SMS. We do not send unsolicited marketing without your consent."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "03",
+          "id": "who-we-share-it-with",
+          "title": "Who we share it with",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "We share your data only with those who need it to fulfil your booking:"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "lead": "The assigned nurse:",
+                  "text": "Receives your name, address, health data, and booking details before the visit."
+                },
+                {
+                  "lead": "Pharmacy partner:",
+                  "text": "Receives order details to prepare your kit where consumables or medicines are required."
+                },
+                {
+                  "lead": "Payment processor (Razorpay):",
+                  "text": "Processes your payment under their own privacy policy and PCI-DSS standards."
+                },
+                {
+                  "lead": "Meta (Facebook):",
+                  "text": "We share hashed contact details (phone number and name) and website activity with Meta Platforms to measure and improve our advertising. This data is transmitted in hashed form and used solely for ad measurement and attribution under Meta's data processing terms."
+                },
+                {
+                  "lead": "Regulatory authorities:",
+                  "text": "If required by law, court order, or government direction under applicable Indian law."
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "We do not sell your data"
+            },
+            {
+              "type": "p",
+              "text": "immidit does not sell, rent, or trade your personal or health data to any third party for marketing, advertising, or commercial purposes. Your health data is never used for profiling or analytics beyond what is needed to run your booking."
+            }
+          ]
+        },
+        {
+          "n": "04",
+          "id": "health-data-medical-accuracy",
+          "title": "Health data & medical accuracy",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Health information you provide — including medical conditions, allergies, blood group, medications, and prescription documents — is classified as sensitive personal data under the Digital Personal Data Protection Act, 2023."
+            },
+            {
+              "type": "p",
+              "text": "We collect this data exclusively for the purpose of coordinating safe home nursing care. Nurses are qualified healthcare professionals. immidit coordinates care but does not provide medical advice. Health data is not used for profiling, insurance underwriting, or any purpose beyond care coordination."
+            }
+          ]
+        },
+        {
+          "n": "05",
+          "id": "how-long-we-keep-it",
+          "title": "How long we keep it",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Clinical records associated with completed home nursing visits are retained for 7 years from the date of service, as required under Indian healthcare regulations (Clinical Establishments Act and applicable state rules)."
+            },
+            {
+              "type": "p",
+              "text": "Non-clinical data — your profile name, saved addresses, and app preferences — can be deleted on request at any time (see Section 06 below). If you delete your account, we remove all non-clinical data immediately and flag clinical records as inactive."
+            }
+          ]
+        },
+        {
+          "n": "06",
+          "id": "your-rights",
+          "title": "Your rights (DPDP Act 2023)",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Under the Digital Personal Data Protection Act, 2023, you have the right to:"
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "lead": "Access",
+                  "text": " the personal data we hold about you — email us and we will provide a summary within 30 days."
+                },
+                {
+                  "lead": "Correct",
+                  "text": " inaccurate information via the Profile section of the app or by emailing us."
+                },
+                {
+                  "lead": "Delete",
+                  "text": " non-clinical data — use the account deletion option below, or email privacy@immidit.com. Clinical records linked to completed visits are retained for the 7-year statutory period."
+                },
+                {
+                  "lead": "Withdraw consent",
+                  "text": " — you may withdraw consent for non-essential data processing at any time, subject to the limitation that withdrawal may affect your ability to use certain services."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "07",
+          "id": "health-data-security",
+          "title": "Health data security",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "All data transmitted between your device and our servers uses TLS 1.2+ encryption (HTTPS). Health data stored in our database is encrypted at rest. Access to health records is restricted to authorised staff and the specific nurse assigned to your booking."
+            },
+            {
+              "type": "p",
+              "text": "We conduct regular internal security reviews. If a data breach occurs that affects your personal data, we will notify you within 72 hours as required by applicable law."
+            }
+          ]
+        },
+        {
+          "n": "08",
+          "id": "cookies-tracking",
+          "title": "Cookies & tracking",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "immidit uses minimal cookies — those strictly necessary for session management (keeping you logged in). We also use the Meta Pixel, a tracking tool that helps us measure the effectiveness of our advertisements. The Meta Pixel collects anonymised activity data (pages visited, booking steps completed) and, where you have provided them, hashed contact details for ad attribution. It does not expose your identifiable information to Meta in readable form."
+            },
+            {
+              "type": "p",
+              "text": "You can opt out of Meta's use of your data for ads at any time via facebook.com/settings or through your device's ad-tracking preferences.",
+              "links": [
+                {
+                  "text": "facebook.com/settings",
+                  "href": "https://www.facebook.com/settings?tab=ads"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "09",
+          "id": "privacy-requests",
+          "title": "Privacy requests",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "For any privacy-related requests — access, correction, or deletion — contact us at privacy@immidit.com. We will acknowledge your request within 5 business days and resolve it within 30 days."
+            }
+          ]
+        },
+        {
+          "n": "10",
+          "id": "grievance-officer",
+          "title": "Grievance Officer",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "As required under India's Information Technology Act 2000 and the IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021, immidit has designated a Grievance Officer for data protection concerns:"
+            },
+            {
+              "type": "address",
+              "lines": [
+                "Nikhil Kumar",
+                "Grievance Officer — Antarlaapika Private Limited",
+                "grievance@immidit.com"
+              ],
+              "note": "Complaints are acknowledged within 24 hours and resolved within 30 days."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "id": "delete-my-account",
+        "title": "Delete my account & data",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "This permanently removes your profile, health data, saved addresses, and booking history. Clinical records from completed visits are retained for 7 years as required by law. Active bookings will be cancelled. This cannot be undone."
+          }
+        ]
+      }
+    },
+    "terms": {
+      "slug": "terms",
+      "file": "terms.html",
+      "title": "Terms of Service",
+      "titleTag": "Terms of Service — immidit Healthcare",
+      "updated": "12 November 2026",
+      "intro": "These terms apply when you use immidit to book home healthcare services. They are written to be clear, not to confuse.",
+      "keyPoints": [
+        "immidit is a care coordination platform — not a hospital, clinic, or emergency service. For emergencies, call 108.",
+        "Nurses are qualified healthcare professionals and independent service partners. immidit coordinates your booking but does not provide medical advice.",
+        "Refunds are only available before kit dispatch. No refund once the nurse has arrived.",
+        "Governed by the laws of India. Disputes fall under the exclusive jurisdiction of courts in Gurugram, Haryana."
+      ],
+      "notices": [
+        {
+          "type": "notice",
+          "title": "immidit is NOT an emergency service",
+          "text": "If you or someone nearby is experiencing a medical emergency — chest pain, difficulty breathing, severe bleeding, loss of consciousness, or stroke symptoms — call 108 immediately."
+        }
+      ],
+      "sections": [
+        {
+          "n": "01",
+          "id": "what-immidit-is",
+          "title": "What immidit is",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "immidit is a home healthcare platform operated by Antarlaapika Private Limited (Gurugram, Haryana, India — CIN pending). We connect patients in Delhi-NCR with trained, verified healthcare professionals who visit your home to carry out clinical procedures."
+            },
+            {
+              "type": "p",
+              "text": "Antarlaapika Private Limited acts solely as a technology intermediary and care coordination platform. Nurses and healthcare professionals who fulfil bookings are independent qualified professionals or partner entities. immidit is not a hospital, standalone clinic, employer of nurses, or provider of medical diagnosis, treatment plans, or prescriptions.",
+              "lead": "Platform role:"
+            },
+            {
+              "type": "p",
+              "text": "Healthcare involves inherent clinical variability. immidit does not guarantee specific clinical results from any procedure booked through the platform.",
+              "lead": "No guaranteed outcomes:"
+            }
+          ]
+        },
+        {
+          "n": "02",
+          "id": "who-can-use-immidit",
+          "title": "Who can use immidit",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You must be at least 18 years old to create an account and place bookings. If you are booking on behalf of a minor or elderly family member, you confirm you are their parent, legal guardian, or authorised caregiver and take full responsibility for the booking."
+            },
+            {
+              "type": "p",
+              "text": "By using immidit you confirm that all information provided is accurate and that you are authorised to consent to the clinical procedure being booked."
+            }
+          ]
+        },
+        {
+          "n": "03",
+          "id": "services-we-provide",
+          "title": "Services we provide",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Our nurses carry out specific, pre-ordered clinical tasks at your address. Current services include:"
+            },
+            {
+              "type": "plainul",
+              "items": [
+                "Intramuscular and intravenous injections",
+                "IV fluid / hydration drips",
+                "Wound cleaning and dressing",
+                "Urinary catheter insertion and care",
+                "Vaccination administration (with prescription or doctor order)",
+                "Blood sample collection (where offered)"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Certain procedures require a valid doctor's prescription before the nurse can proceed. You will be asked to upload or show this at booking or on nurse arrival. Nurses are qualified healthcare professionals. immidit coordinates care but does not provide medical advice."
+            }
+          ]
+        },
+        {
+          "n": "04",
+          "id": "health-data-medical-accuracy",
+          "title": "Health data & medical accuracy",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "DPDP Act 2023 — Health Data"
+            },
+            {
+              "type": "p",
+              "text": "Health data (medical conditions, allergies, blood group, prescription documents) is classified as sensitive personal data under India's Digital Personal Data Protection Act, 2023. We collect it solely for care coordination. It is never sold, rented, or shared for commercial purposes. See our Privacy Policy for full details."
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "lead": "Accurate health information:",
+                  "text": " Provide correct blood group, allergies, medications, and conditions. Inaccurate disclosures can be clinically dangerous; you bear responsibility for consequences arising from incorrect information you provide."
+                },
+                {
+                  "lead": "Valid prescription:",
+                  "text": " For prescription-only services, provide a legible, valid prescription from a registered medical practitioner."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "05",
+          "id": "your-responsibilities",
+          "title": "Your responsibilities",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "lead": "Be present and accessible:",
+                  "text": " Ensure yourself or an authorised adult is at the address at the scheduled time. The nurse cannot leave consumables or medications unattended."
+                },
+                {
+                  "lead": "Safe environment:",
+                  "text": " Provide a reasonably clean and safe workspace for the nurse. Do not harass, threaten, or obstruct our staff or partner professionals."
+                },
+                {
+                  "lead": "No self-medication:",
+                  "text": " Do not alter, skip, or supplement the nurse's procedure with unprescribed medications without informing them first."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": "06",
+          "id": "cancellation-policy",
+          "title": "Cancellation policy",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "lead": "Before kit dispatch",
+                  "text": " — cancellation allowed. A processing and pharmacy preparation fee is deducted; the balance is refunded within 5–7 business days to your original payment method."
+                },
+                {
+                  "lead": "After kit dispatch — no cancellation.",
+                  "text": " Once your kit has been dispatched from the pharmacy, the booking cannot be cancelled."
+                },
+                {
+                  "lead": "After nurse arrival — no refund,",
+                  "text": " unless there is a clear, documented service failure on immidit's part."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "text": "Cash or UPI bookings confirmed at the door are non-refundable once the service has been delivered."
+            }
+          ]
+        },
+        {
+          "n": "07",
+          "id": "payment-terms",
+          "title": "Payment terms",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "All payments are collected online via Razorpay at the time of booking. Service prices range from ₹299 to ₹899 per visit; the exact price is shown before you confirm payment."
+            },
+            {
+              "type": "p",
+              "text": "Refunds (where applicable under Section 06 above) are processed to the original payment source within 5–7 business days. immidit does not store full card numbers; all payment data is handled by Razorpay under PCI-DSS standards."
+            }
+          ]
+        },
+        {
+          "n": "08",
+          "id": "limitation-of-liability",
+          "title": "Limitation of liability",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Antarlaapika Private Limited is a technology platform connecting patients to independent nurse professionals. We are not the employer of nurses and are not liable for acts or omissions by independent professionals beyond our reasonable control.",
+              "lead": "Platform intermediary:"
+            },
+            {
+              "type": "p",
+              "text": "Our total liability to you for any claim arising from use of the platform shall not exceed the amount you paid for the specific booking giving rise to the claim.",
+              "lead": "Liability cap:"
+            },
+            {
+              "type": "p",
+              "text": "We are not liable for adverse outcomes arising from: (a) inaccurate health information provided by you; (b) non-compliance with nurse instructions; (c) underlying medical conditions not disclosed at booking; or (d) force majeure events."
+            }
+          ]
+        },
+        {
+          "n": "09",
+          "id": "governing-law-jurisdiction",
+          "title": "Governing law & jurisdiction",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "These Terms are governed by the laws of India, including but not limited to the Information Technology Act 2000, the Consumer Protection Act 2019, and the Digital Personal Data Protection Act 2023."
+            },
+            {
+              "type": "p",
+              "text": "Any dispute arising out of or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts at Gurugram, Haryana, India."
+            }
+          ]
+        },
+        {
+          "n": "10",
+          "id": "changes-to-these-terms",
+          "title": "Changes to these terms",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "We may update these Terms from time to time. Material changes will be communicated via SMS or in-app notification at least 7 days before they take effect. Continuing to use the platform after the effective date constitutes acceptance of the revised Terms."
+            }
+          ]
+        },
+        {
+          "n": "11",
+          "id": "contact-us",
+          "title": "Contact us",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Questions about these Terms? Write to us at contact@immidit.com. We aim to respond within 2 business days."
+            },
+            {
+              "type": "address",
+              "lines": [
+                "Antarlaapika Private Limited",
+                "Gurugram, Haryana — 122001, India"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "refund": {
+      "slug": "refund",
+      "file": "refund.html",
+      "title": "Refund & Cancellation",
+      "titleTag": "Refund & Cancellation Policy — immidit Healthcare",
+      "updated": "12 November 2026",
+      "intro": "We aim to be fair and transparent. Here is exactly when you can cancel and what you can expect to get back.",
+      "keyPoints": [
+        "You can cancel and get a partial refund before the kit is dispatched from the pharmacy.",
+        "No cancellation or refund once the kit is dispatched or the nurse has arrived.",
+        "Eligible refunds are processed within 5–7 business days to your original payment method.",
+        "Cash or UPI bookings settled in person are non-refundable once the service has been delivered."
+      ],
+      "notices": [
+        {
+          "type": "rows",
+          "label": "Cancellation window at a glance",
+          "rows": [
+            {
+              "title": "Before kit dispatch — Refund available",
+              "text": "Cancel via the app or WhatsApp. A processing and pharmacy preparation fee is deducted; the balance is refunded within 5–7 business days."
+            },
+            {
+              "title": "After kit dispatch — No cancellation",
+              "text": "Once the pharmacy has dispatched your kit, the booking must proceed. The kit contains medicines/consumables prepared specifically for you."
+            },
+            {
+              "title": "After nurse arrival — No refund",
+              "text": "Once the healthcare professional has arrived at your location, no refund is issued — regardless of whether the procedure was completed — unless there is a clear, documented service failure on immidit's part."
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "n": "01",
+          "id": "refund-timelines",
+          "title": "Refund timelines",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Eligible refunds are processed within 5–7 business days to the original payment method used at checkout. Razorpay gateway charges (if any) are non-refundable."
+            },
+            {
+              "type": "p",
+              "text": "settled in person at the time of service are non-refundable once the service has been delivered.",
+              "lead": "Cash or UPI payments"
+            },
+            {
+              "type": "p",
+              "text": "Refunds are credited to the same account or card used for the original transaction. We do not issue refunds to a different payment method."
+            }
+          ]
+        },
+        {
+          "n": "02",
+          "id": "service-failures",
+          "title": "Service failures & guaranteed refunds",
+          "blocks": [
+            {
+              "type": "plainul",
+              "items": [
+                "If the nurse does not arrive within 45 minutes of the promised ETA, you receive an automatic full refund. No questions asked.",
+                "If the service was not delivered as described (wrong procedure, incomplete service), contact support within 24 hours of the scheduled visit with details and we will investigate and resolve your case — which may include a full or partial refund.",
+                "If immidit cancels your booking for operational reasons, you receive a full refund within 5–7 business days."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "03",
+          "id": "not-eligible",
+          "title": "Not eligible for refund",
+          "blocks": [
+            {
+              "type": "plainul",
+              "items": [
+                "Any booking where the kit has been dispatched from the pharmacy.",
+                "Any booking where the nurse has arrived at the patient location.",
+                "Prescription or consultation fees once the doctor has called or the consultation has commenced.",
+                "Cash or UPI payments settled in person once the service has been delivered.",
+                "Situations where service could not be completed due to inaccurate patient information, absence of an authorised adult at the address, or inability to provide a required prescription."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "04",
+          "id": "how-to-cancel",
+          "title": "How to cancel",
+          "blocks": [
+            {
+              "type": "plainul",
+              "items": [
+                "Tap \"Cancel booking\" on the booking detail screen in the app. This option is only available before kit dispatch.",
+                {
+                  "text": "WhatsApp us at +91 89290 89293 with your booking ID.",
+                  "links": [
+                    {
+                      "text": "+91 89290 89293",
+                      "href": "/whatsapp"
+                    }
+                  ]
+                },
+                "Email contact@immidit.com with your booking ID and reason."
+              ]
+            }
+          ]
+        },
+        {
+          "n": "05",
+          "id": "governing-law-disputes",
+          "title": "Governing law & disputes",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "This Refund & Cancellation Policy is governed by the laws of India, including the Consumer Protection Act 2019. Any dispute arising from a refund or cancellation decision shall be subject to the exclusive jurisdiction of the courts at Gurugram, Haryana, India."
+            },
+            {
+              "type": "p",
+              "text": "If you believe a refund has been incorrectly denied, please contact our Grievance Officer at grievance@immidit.com. We will respond within 24 hours and resolve the complaint within 30 days."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "id": "still-have-a-question",
+        "title": "Still have a question?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "WhatsApp us at +91 89290 89293 or email contact@immidit.com",
+            "links": [
+              {
+                "text": "+91 89290 89293",
+                "href": "/whatsapp"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text": "We respond within 2 business days."
+          }
+        ]
+      }
+    }
+  },
+  "footer": {
+    "brand": "Immidit Healthcare",
+    "line1": "Home nursing in Gurugram, Haryana. A brand of Antarlaapika Private Limited.",
+    "callLabel": "Call or WhatsApp:",
+    "callNumber": "+91 89290 89262",
+    "callHref": "tel:+918929089262",
+    "callTail": "7 AM to 12 midnight.",
+    "privacyLabel": "Your privacy:",
+    "privacyText": "we use the details you share only to arrange and follow up on your visit, and we never sell them. This page uses Google and Meta tags to measure our ads. After you book, your mobile number is shared with Google only in scrambled (hashed) form; your name and address are never sent to them.",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms"
+      },
+      {
+        "label": "Refund & Cancellation Policy",
+        "href": "/refund"
+      }
+    ],
+    "emergency": "For a medical emergency, call 112 or go to the nearest hospital. Photos are illustrative."
+  }
+}
