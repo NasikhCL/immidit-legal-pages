@@ -40,6 +40,7 @@ Everything was lifted from the current immidit.com home page and its stylesheet,
 - Navy `#10233d` for headings, ink `#2a1e19` for body text, hairline `#eaf0f7` for rules, cream `#fff9f3` for the "Key points" panel, `#285787` for links.
 - Footer `#2a1e19` with `#b9b9c2` text at 13.5px.
 - Container widths 576px / 1138px with 20px / 24px gutters; header 64px on phone, 96px on desktop, with the Contact Us pill.
+- On desktop the contents rail takes 220px, the gap is 56px and the body fills the rest, about 79 characters at 16px. The title, the intro and the body all sit on that same column, so every right edge lines up.
 
 Two places had no home-page precedent, so the closest existing pattern was used: the contents rail (a plain numbered list in link blue) and the "Key points" panel (the cream card with a small caps label and orange bullets).
 
